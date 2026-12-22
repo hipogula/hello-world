@@ -12,7 +12,7 @@ individually turns 59^13 attempts into roughly 59 * 13.
 ## Run
 
     python -m venv .venv
-    . .venv/bin/activate        # Windows: .venv\Scripts\activate
+    source .venv/bin/activate        # Windows: .venv\Scripts\activate
     pip install .
     hello-world            # throttled, so you can watch
     hello-world --fast     # unthrottled, so you can't
